@@ -24,3 +24,6 @@ This string variable is only used for cosmetic purposes on the boot menu.
 
 ### listinbootmenu
 This numeric variable is used for sorting the systems in an array for the boot menu to use and display the systems in order. **This variable will not be used in modded OS files due to possible conflictions.**
+
+### startupstring
+This string variable is only used for cosmetic purposes in the `player.py` file for the `startup()` function.
